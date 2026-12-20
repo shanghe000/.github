@@ -2,10 +2,10 @@
 
 ![Project cover — xuan jing](docs/images/cover.svg)
 
-这里存放个人开源项目的默认贡献规范、反馈表单与维护手册。
+这里存放个人公开项目的默认贡献规范、反馈表单与维护手册。
 
 - [开源维护手册](docs/PLAYBOOK.md)：从新项目到日常维护。
-- [开源项目模板](https://github.com/shanghe000/open-source-starter)：复制后即可开始。
+- [项目模板](https://github.com/shanghe000/open-source-starter)：复制后即可开始。
 - [贡献指南](CONTRIBUTING.md) · [行为规范](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md)。
 - [个人主页](https://github.com/shanghe000)。
 
@@ -24,3 +24,7 @@ Issue 表单位于 `.github/ISSUE_TEMPLATE/`。如果目标仓库已有自己的
 可在 [Actions](https://github.com/shanghe000/.github/actions) 中手动运行。
 
 实现与继承规则参见 [GitHub 官方说明](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)。
+
+## 许可证
+
+本仓库的原创内容采用 [MITNC-1.0](LICENSE)。其他仓库的许可见各自的许可证文件。

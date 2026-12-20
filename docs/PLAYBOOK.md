@@ -28,7 +28,7 @@ python3 scripts/new_project.py my-project --description "一句话说明解决�
 开始编码前完成：
 
 - README：解决的问题、适用对象、安装与最小示例、当前状态、截图或演示、限制。
-- 许可证：新模板使用 MIT；复用第三方内容时保留其要求。既有项目缺许可证时单独决定，不自动补许可。
+- 许可证：项目模板采用 [MITNC-1.0](https://github.com/shanghe000/open-source-starter/blob/main/LICENSE)。分发时保留许可声明和第 2 条的限制。第三方内容遵循各自的许可。既有项目缺许可证时单独决定，不自动补许可。
 - 配置：只提交示例；本地配置与凭据进入忽略清单。
 - 仓库 About：一句话简介与 3–6 个准确的主题；有真实演示地址再填 Website。
 - 在 `Repository quality` 之外增加对应技术栈的真实测试、构建工作流。
